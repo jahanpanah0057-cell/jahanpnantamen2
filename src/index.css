@@ -1,0 +1,17 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+}
+/* Fix for details summary icon rotation */
+details[open] > summary svg {
+  transform: rotate(-90deg);
+}
+/* CKEditor RTL fix */
+.ck-editor__editable_inline {
+    text-align: right !important;
+    direction: rtl !important;
+}
